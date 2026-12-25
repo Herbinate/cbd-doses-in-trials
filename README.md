@@ -86,4 +86,4 @@ No second person coded the trials independently. If a row matters for your work,
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Please credit the source with a link:
 
-> Andrew Damian, Herbinate (2026). Cannabidiol doses tested in 78 randomised trials, by condition. Edition 2026-12. https://herbinate.com/research/cbd-doses-in-trials
+> Andrew Damian, Herbinate (2026). Cannabidiol doses tested in 78 randomised trials, by condition. Edition 2026-12. https://herbinate.com/research/cbd-doses-in-trials https://doi.org/10.5281/zenodo.25642990
