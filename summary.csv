@@ -1,0 +1,17 @@
+schedule,dose_unit,condition_group,trials,median_highest_dose,smallest_highest_dose,largest_highest_dose
+daily,mg/day,All,42,300,15,1200
+daily,mg/day,"Anxiety, mood and stress",5,300,25,300
+daily,mg/day,Cancer,3,300,135,600
+daily,mg/day,"Heart, gut, skin and other",5,300,60,450
+daily,mg/day,Neurology and development,3,300,80,300
+daily,mg/day,Pain and joints,10,150,20,800
+daily,mg/day,Sleep,4,125,15,300
+daily,mg/day,Substance use,9,800,300,1200
+single,mg/dose,All,17,600,30,1200
+single,mg/dose,"Anxiety, mood and stress",3,400,300,600
+single,mg/dose,Psychosis,4,600,600,1000
+single,mg/dose,Substance use,5,800,600,1200
+daily,mg/kg/day,All,16,20,2,50
+daily,mg/kg/day,Epilepsy,7,20,20,50
+daily,mg/kg/day,"Heart, gut, skin and other",4,16.2,2,20
+daily,mg/kg/day,Neurology and development,5,10,10,20
